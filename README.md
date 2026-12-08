@@ -13,7 +13,7 @@ Lo que más trabajo:
 - **Automatización**: Bash y Python para tareas de administración y análisis de logs
 
 **Portfolio** → [marcooctavio89.github.io/portfolio-Marco-Octavio-Maciel-Borges](https://marcooctavio89.github.io/portfolio-Marco-Octavio-Maciel-Borges/)
-Incluye los laboratorios documentados (auditoría de `auth.log`, Wireshark sobre Metasploitable, AD + Samba AD, SIEM con ELK) y una terminal interactiva.
+**Proyectos** → [python_y_ciberseguridad](https://github.com/marcooctavio89/python_y_ciberseguridad): auditoría de `auth.log` en Python, Wireshark sobre Metasploitable, AD + Samba AD y SIEM con ELK.
 
 Español, catalán y portugués nativos · Inglés B2
 
