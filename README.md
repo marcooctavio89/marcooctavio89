@@ -17,4 +17,4 @@ Lo que más trabajo:
 
 Español, catalán y portugués nativos · Inglés B2
 
-[marcooctavio89@gmail.com](mailto:marcooctavio89@gmail.com) · [CV en PDF](https://marcooctavio89.github.io/portfolio-Marco-Octavio-Maciel-Borges/Marco_Maciel_CV.pdf)
+[marcooctavio89@gmail.com](mailto:marcooctavio89@gmail.com) · [LinkedIn](https://www.linkedin.com/in/marco-octavio-maciel-borges-24aa082b4) · [CV en PDF](https://marcooctavio89.github.io/portfolio-Marco-Octavio-Maciel-Borges/Marco_Maciel_CV.pdf)
